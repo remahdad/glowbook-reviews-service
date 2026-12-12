@@ -1,0 +1,67 @@
+:root {
+  --bs-primary: #631F1B;
+  --bs-primary-rgb: 99, 31, 27;
+  --bs-body-bg: #F9F7F4;
+  --bs-body-color: #252525;
+  --bs-body-font-family: 'Inter', sans-serif;
+  --gb-accent: #626B48;
+  --gb-secondary: #C5B8AE;
+}
+
+body { background: var(--bs-body-bg); color: var(--bs-body-color); }
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--bs-primary);
+}
+
+/* العربي */
+[dir="rtl"] { --bs-body-font-family: 'IBM Plex Sans Arabic', sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4,
+[dir="rtl"] .navbar-brand { font-family: 'Noto Naskh Arabic', serif; }
+
+/* Navbar */
+.gb-nav { background: transparent; border-bottom: 1px solid var(--gb-secondary); }
+.gb-nav .navbar-brand { font-size: 1.8rem; font-weight: 600; }
+.gb-nav .nav-link { color: var(--bs-body-color); }
+.gb-nav .nav-link:hover { color: var(--bs-primary); }
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: #631F1B; --bs-btn-border-color: #631F1B;
+  --bs-btn-hover-bg: #4d1815; --bs-btn-hover-border-color: #4d1815;
+  --bs-btn-active-bg: #4d1815; --bs-btn-active-border-color: #4d1815;
+}
+.btn-outline-primary {
+  --bs-btn-color: #631F1B; --bs-btn-border-color: #631F1B;
+  --bs-btn-hover-bg: #631F1B; --bs-btn-hover-border-color: #631F1B;
+}
+.btn-accent {
+  background: var(--gb-accent); border-color: var(--gb-accent); color: #fff;
+}
+.btn-accent:hover { background: #4f5739; border-color: #4f5739; color: #fff; }
+
+/* Cards */
+.card { background: #fff; border: 1px solid var(--gb-secondary); border-radius: .5rem; }
+.gb-stat { text-align: center; }
+.gb-stat .num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--bs-primary); }
+[dir="rtl"] .gb-stat .num { font-family: 'Noto Naskh Arabic', serif; }
+
+/* Stars */
+.gb-stars { color: var(--gb-accent); letter-spacing: 2px; font-size: 1.1rem; }
+
+/* Star picker (radio buttons) */
+.gb-rate .btn-check:checked + .btn { background: var(--gb-accent); border-color: var(--gb-accent); color: #fff; }
+.gb-rate .btn { border-color: var(--gb-secondary); color: var(--bs-body-color); }
+
+/* Table */
+.table { --bs-table-bg: #fff; }
+.table thead th { color: var(--bs-primary); border-bottom: 2px solid var(--gb-secondary); }
+.badge-hidden { background: var(--gb-secondary); color: #252525; }
+.badge-visible { background: var(--gb-accent); color: #fff; }
+
+/* Focus مرئي للكيبورد */
+a:focus-visible, button:focus-visible, .btn:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--gb-accent); outline-offset: 2px;
+}
+

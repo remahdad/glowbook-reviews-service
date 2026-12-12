@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'my_reviews'       => 'تقييماتي',
+    'pending_title'    => 'بانتظار تقييمك',
+    'submitted_title'  => 'التقييمات المرسلة',
+    'no_pending'       => 'لا توجد مواعيد مكتملة بانتظار التقييم.',
+    'no_reviews'       => 'لا توجد تقييمات بعد.',
+    'write_review'     => 'اكتبي تقييمًا',
+    'edit_review'      => 'تعديل التقييم',
+    'rating'           => 'التقييم',
+    'rating_of'        => ':n من 5',
+    'comment'          => 'التعليق',
+    'comment_placeholder' => 'شاركينا تجربتك (اختياري)',
+    'booking_no'       => 'الحجز',
+    'customer'         => 'العميلة',
+    'status'           => 'الحالة',
+    'actions'          => 'الإجراءات',
+    'visible'          => 'ظاهر',
+    'hidden'           => 'مخفي',
+    'hide'             => 'إخفاء',
+    'show'             => 'إظهار',
+    'edit'             => 'تعديل',
+    'delete'           => 'حذف',
+    'save'             => 'حفظ',
+    'cancel'           => 'إلغاء',
+    'confirm_delete'   => 'هل أنتِ متأكدة من حذف هذا التقييم؟',
+
+    // Admin
+    'admin_title'      => 'إدارة التقييمات',
+    'average'          => 'متوسط التقييم',
+    'total'            => 'عدد التقييمات',
+    'hidden_count'     => 'التقييمات المخفية',
+    'pending_reports'  => 'البلاغات المعلقة',
+];

@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'my_reviews'       => 'My Reviews',
+    'pending_title'    => 'Waiting for your review',
+    'submitted_title'  => 'Submitted reviews',
+    'no_pending'       => 'No completed appointments waiting for a review.',
+    'no_reviews'       => 'No reviews yet.',
+    'write_review'     => 'Write a review',
+    'edit_review'      => 'Edit your review',
+    'rating'           => 'Rating',
+    'rating_of'        => ':n out of 5',
+    'comment'          => 'Comment',
+    'comment_placeholder' => 'Tell us about your experience (optional)',
+    'booking_no'       => 'Booking',
+    'customer'         => 'Customer',
+    'status'           => 'Status',
+    'actions'          => 'Actions',
+    'visible'          => 'Visible',
+    'hidden'           => 'Hidden',
+    'hide'             => 'Hide',
+    'show'             => 'Show',
+    'edit'             => 'Edit',
+    'delete'           => 'Delete',
+    'save'             => 'Save',
+    'cancel'           => 'Cancel',
+    'confirm_delete'   => 'Are you sure you want to delete this review?',
+
+    // Admin
+    'admin_title'      => 'Reviews Moderation',
+    'average'          => 'Average rating',
+    'total'            => 'Total reviews',
+    'hidden_count'     => 'Hidden reviews',
+    'pending_reports'  => 'Pending reports',
+];
