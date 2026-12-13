@@ -8,9 +8,6 @@ use App\Services\ReviewService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
-/**
- * REST API (JSON) لخدمة Reviews — يُستخدم من الخدمات الأخرى ومن عميل خارجي.
- */
 class ReviewController extends Controller
 {
     public function __construct(private ReviewService $reviews) {}
@@ -20,7 +17,7 @@ class ReviewController extends Controller
         return $r->attributes->get('auth_user');
     }
 
-    /** GET /api/reviews?booking_id=  → التقييمات + المتوسط */
+    /** GET /api/reviews?booking_id=  → التقييمات */
     public function index(Request $request): JsonResponse
     {
         $query = Review::query();

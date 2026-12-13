@@ -8,10 +8,7 @@ use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Support\Arr;
 use Illuminate\Validation\ValidationException;
 
-/**
- * كل قواعد المشروع هنا، ويستخدمها الـ API Controller والـ Page Controller.
- * $user = ['id' => .., 'role' => 'customer|admin|beautician', ...] من Users API
- */
+
 class ReviewService
 {
     public function __construct(private ServiceClient $api) {}

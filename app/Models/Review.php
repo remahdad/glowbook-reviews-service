@@ -25,7 +25,7 @@ class Review extends Model
         return $this->hasMany(ReviewReport::class);
     }
 
-    // عرض التقييمات الظاهرة فقط (غير المخفية)
+    // عرض التقييمات الظاهرة فقط 
     public function scopeVisible($query)
     {
         return $query->where('is_hidden', false);

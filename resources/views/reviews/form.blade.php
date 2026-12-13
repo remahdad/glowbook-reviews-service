@@ -2,12 +2,6 @@
 
 @section('title', __('reviews.write_review'))
 
-{{--
-  المتغيرات المطلوبة:
-  $review     : null عند الإنشاء، أو موديل Review عند التعديل
-  $booking_id : رقم الحجز (عند الإنشاء)
-  $booking    : (اختياري) بيانات الحجز: service_name, start_time
---}}
 
 @section('content')
 @php

@@ -2,19 +2,9 @@
 
 @section('title', __('reviews.admin_title'))
 
-{{--
-  المتغيرات المطلوبة:
-  $reviews        : كل التقييمات (paginate)
-  $average        : متوسط التقييم (للتقييمات الظاهرة)
-  $total          : عدد التقييمات
-  $hiddenCount    : عدد التقييمات المخفية
-  $pendingReports : عدد البلاغات المعلقة
---}}
-
 @section('content')
 <h1 class="mb-4">{{ __('reviews.admin_title') }}</h1>
 
-{{-- بطاقات الملخص --}}
 <div class="row g-3 mb-4">
     <div class="col-6 col-md-3">
         <div class="card gb-stat"><div class="card-body">
@@ -42,7 +32,7 @@
     </div>
 </div>
 
-{{-- جدول الإشراف --}}
+
 <div class="card">
     <div class="table-responsive">
         <table class="table align-middle mb-0">

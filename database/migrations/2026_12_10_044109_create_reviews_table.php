@@ -11,14 +11,14 @@ return new class extends Migration
         Schema::create('reviews', function (Blueprint $table) {
             $table->id();
 
-            // REF فقط: بدون foreign key لأن الجداول في قواعد بيانات ثانية
-            $table->unsignedBigInteger('booking_id')->unique(); // تقييم واحد لكل حجز
+            
+            $table->unsignedBigInteger('booking_id')->unique(); 
             $table->unsignedBigInteger('customer_id')->index();
 
-            $table->unsignedTinyInteger('rating'); // من 1 إلى 5 (يُتحقق منه في الـ validation)
+            $table->unsignedTinyInteger('rating'); 
             $table->text('comment')->nullable();
 
-            // للإشراف: الأدمن يقدر يخفي التقييم المسيء
+           
             $table->boolean('is_hidden')->default(false);
 
             $table->timestamps(); // created_at, updated_at

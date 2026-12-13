@@ -1,11 +1,8 @@
 <?php
 
-// ألصقيها في routes/web.php
-
 use App\Http\Controllers\ReviewPageController;
 use Illuminate\Support\Facades\Route;
 
-// تبديل اللغة (عربي/إنجليزي)
 Route::get('/lang/{locale}', function (string $locale) {
     abort_unless(in_array($locale, ['ar', 'en']), 404);
     session(['locale' => $locale]);

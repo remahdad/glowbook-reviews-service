@@ -129,7 +129,7 @@ class ReviewPageController extends Controller
         return back()->with('success', __('reviews.visibility_changed'));
     }
 
-    /** GET /admin/reviews — لوحة الأدمن */
+    /** GET /admin/reviews */
     public function admin(Request $request): View
     {
         abort_unless($this->user($request)['role'] === 'admin', 403);

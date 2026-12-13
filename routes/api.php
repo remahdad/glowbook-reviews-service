@@ -1,6 +1,6 @@
 <?php
 
-// ألصقيها في routes/api.php
+
 
 use App\Http\Controllers\Api\ReviewController;
 use Illuminate\Support\Facades\Route;

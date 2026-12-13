@@ -2,11 +2,6 @@
 
 @section('title', __('reviews.my_reviews'))
 
-{{--
-  المتغيرات المطلوبة من الـ Controller:
-  $eligibleBookings : حجوزات مكتملة بدون تقييم (من Bookings API) — كل عنصر: id, service_name, start_time
-  $reviews          : تقييمات العميل الحالي (من reviews_db)
---}}
 
 @section('content')
 <h1 class="mb-4">{{ __('reviews.my_reviews') }}</h1>

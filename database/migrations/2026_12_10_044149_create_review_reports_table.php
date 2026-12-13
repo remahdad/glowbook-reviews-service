@@ -11,10 +11,10 @@ return new class extends Migration
         Schema::create('review_reports', function (Blueprint $table) {
             $table->id();
 
-            // FK حقيقي: نفس قاعدة البيانات (reviews_db)
+            
             $table->foreignId('review_id')->constrained('reviews')->cascadeOnDelete();
 
-            // REF فقط: المستخدم في users_db
+    
             $table->unsignedBigInteger('reporter_id')->index();
 
             $table->string('reason');
@@ -22,7 +22,7 @@ return new class extends Migration
 
             $table->timestamps();
 
-            // نفس المستخدم ما يبلّغ عن نفس التقييم مرتين
+           
             $table->unique(['review_id', 'reporter_id']);
         });
     }
