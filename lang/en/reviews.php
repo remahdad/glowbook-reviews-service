@@ -26,6 +26,16 @@ return [
     'cancel'           => 'Cancel',
     'confirm_delete'   => 'Are you sure you want to delete this review?',
 
+    // Login
+    'login'                  => 'Log in',
+    'logout'                 => 'Log out',
+    'email'                  => 'Email',
+    'password'               => 'Password',
+    'err_invalid_credentials' => 'Invalid email or password.',
+    'err_account_inactive'   => 'This account is inactive.',
+    'err_login_throttled'    => 'Too many attempts. Please wait a minute and try again.',
+    'err_role_not_allowed'   => 'This account type cannot access reviews.',
+
     // Admin
     'admin_title'      => 'Reviews Moderation',
     'average'          => 'Average rating',

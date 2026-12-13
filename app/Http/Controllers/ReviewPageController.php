@@ -6,6 +6,7 @@ use App\Models\Review;
 use App\Models\ReviewReport;
 use App\Services\ReviewService;
 use App\Services\ServiceClient;
+use Carbon\Carbon;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Contracts\View\View;
@@ -28,6 +29,25 @@ class ReviewPageController extends Controller
         return $r->attributes->get('auth_token');
     }
 
+    /** Bookings API يرجّع الخدمة داخل service: {name} (وليس service_name) */
+    private function serviceName(array $b): string
+    {
+        return $b['service']['name'] ?? $b['service_name'] ?? ('#' . ($b['service_id'] ?? ''));
+    }
+
+    /** Bookings API يرجّع الوقت بصيغة ISO (UTC)، نعرضه بتوقيت التطبيق */
+    private function formatTime(?string $value): string
+    {
+        if (!$value) {
+            return '';
+        }
+        try {
+            return Carbon::parse($value)->setTimezone(config('app.timezone'))->format('Y-m-d H:i');
+        } catch (\Throwable) {
+            return $value;
+        }
+    }
+
     /** GET /reviews/my — لوحة العميلة */
     public function my(Request $request): View
     {
@@ -42,8 +62,8 @@ class ReviewPageController extends Controller
                                 && !in_array($b['id'], $reviewed))
             ->map(fn ($b) => [
                 'id'           => $b['id'],
-                'service_name' => $b['service_name'] ?? ('#' . ($b['service_id'] ?? '')),
-                'start_time'   => $b['start_time'] ?? '',
+                'service_name' => $this->serviceName($b),
+                'start_time'   => $this->formatTime($b['start_time'] ?? null),
             ])
             ->values();
 
@@ -66,8 +86,8 @@ class ReviewPageController extends Controller
             'review'     => null,
             'booking_id' => $bookingId,
             'booking'    => [
-                'service_name' => $booking['service_name'] ?? ('#' . ($booking['service_id'] ?? '')),
-                'start_time'   => $booking['start_time'] ?? '',
+                'service_name' => $this->serviceName($booking),
+                'start_time'   => $this->formatTime($booking['start_time'] ?? null),
             ],
         ]);
     }
@@ -143,4 +163,3 @@ class ReviewPageController extends Controller
         ]);
     }
 }
-

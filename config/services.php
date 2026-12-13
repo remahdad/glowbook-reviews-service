@@ -2,8 +2,7 @@
 
 return [
 
-    /*Third Party Services (الافتراضي من Laravel)
-    */
+    /*Third Party Services (الافتراضي من Laravel)*/
 
     'postmark' => [
         'token' => env('POSTMARK_TOKEN'),
